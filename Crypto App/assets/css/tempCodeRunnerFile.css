@@ -1,0 +1,31 @@
+.coin-container .right-section .status .container .item{
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 4px;
+}
+.coin-container .right-section .container .item .links{
+    border: 1px solid yellow;
+    width: 50%;
+    display: flex;
+    /* justify-content: space-between; */
+    gap: 8px;
+    font-size: 12px;
+
+}
+
+.coin-container .right-section .container .item .links a{
+    width: 40%;
+    background-color: rgba(67, 67, 224, 0.623);
+    padding:4px 8px 4px 8px ;
+    color: var(--color-black);
+    border-radius:12px;
+    text-align: center;
+}
+
+.coin-container .right-section .container .item .links p{
+    width: 40%;
+    padding:4px 8px 4px 8px ;
+    border-radius:12px;
+    text-align: center;
+    color: var(--color-black);
+}
