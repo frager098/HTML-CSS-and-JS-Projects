@@ -29,3 +29,6 @@
     overflow: hidden;
     text-overflow: ellipsis;
 }
+
+
+Comparison OverviewFeatureJSON.parse().json()What it isA built-in, global JavaScript method.A method on a Response object (e.g., Fetch API).ExecutionSynchronous (blocks code until finished).Asynchronous (returns a Promise).Primary InputA standard JavaScript string containing valid JSON.An HTTP response stream from a network request.Under the HoodEvaluates the string directly.Reads the stream to completion, gets the text, and parses it.

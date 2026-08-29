@@ -1,30 +1,29 @@
-// document.addEventListener("DOMContentLoaded" , fetchGlobal )
+document.addEventListener("DOMContentLoaded", fetchGlobal)
 
-function getLocalStorageData(key){
+function getLocalStorageData(key) {
     const savedData = localStorage.getItem(key);
-    if(!savedData){
+    if (!savedData) {
         return null;
     }
     return savedData;
 }
 
-async function fetchCoinsData(){
-    const url = "https://api.coingecko.com/api/v3/global"
-    const response = await fetch(url ,{ headers :{'x-cg-demo-api-key': 'CG-oNRsMjLZ8F1CmStjFoXqv3Vx'} } );
- 
+
+async function getData() {
+    const response = await fetch("http://localhost:3000");
+
     const data = await response.json();
-    console.log(data)
-    
+
+    console.log(data);
 }
-function fetchGlobal(){
+
+function fetchGlobal() {
     const key = "Global__Data"
-    fetchCoinsData()
-    // const localData = getLocalStorageData(key);
-    // if(!localData){
-    //     fetchCoinsData()
-    // }else{
-    //     displayGlobalData(localData);
-    // }
+    const localData = getLocalStorageData(key);
+    if (!localData) {
+        getData()
+    } else {
+        displayGlobalData(localData);
+    }
     console.log("hello world")
 }
-fetchGlobal()
